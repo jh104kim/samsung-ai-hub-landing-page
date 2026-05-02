@@ -1,0 +1,21 @@
+{
+  "name": "samsung-compressor-ai-hub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "codex": "codex -C .",
+    "codex:55": "codex -C . -m gpt-5.5",
+    "codex:55:web": "codex -C . -m gpt-5.5 --search",
+    "hero:image:openai": "node scripts/generate_openai_hero_image.mjs",
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next build"
+  },
+  "dependencies": {
+    "next": "^16.2.4",
+    "playwright": "^1.59.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}

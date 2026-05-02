@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img">
+  <rect width="420" height="320" rx="12" fill="#f2f0eb"/>
+  <ellipse cx="210" cy="256" rx="132" ry="16" fill="#000" opacity=".12"/>
+  <circle cx="210" cy="154" r="86" fill="#1E3932"/>
+  <circle cx="210" cy="154" r="58" fill="#fff"/>
+  <circle cx="210" cy="154" r="24" fill="#00754A"/>
+  <g stroke="#cba258" stroke-width="14" stroke-linecap="round">
+    <path d="M210 84v38"/>
+    <path d="M210 186v38"/>
+    <path d="M140 154h38"/>
+    <path d="M242 154h38"/>
+    <path d="M160 104l28 28"/>
+    <path d="M232 176l28 28"/>
+    <path d="M260 104l-28 28"/>
+    <path d="M188 176l-28 28"/>
+  </g>
+  <rect x="286" y="132" width="64" height="44" rx="12" fill="#00754A"/>
+  <text x="210" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#006241">Vacuum BLDC Motor</text>
+</svg>

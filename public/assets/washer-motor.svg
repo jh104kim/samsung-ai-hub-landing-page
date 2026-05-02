@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img">
+  <rect width="420" height="320" rx="12" fill="#f2f0eb"/>
+  <ellipse cx="210" cy="258" rx="132" ry="16" fill="#000" opacity=".12"/>
+  <circle cx="210" cy="162" r="100" fill="#1E3932"/>
+  <circle cx="210" cy="162" r="72" fill="#f9f9f9"/>
+  <circle cx="210" cy="162" r="36" fill="#00754A"/>
+  <circle cx="210" cy="162" r="14" fill="#cba258"/>
+  <path d="M210 62c36 42 36 158 0 200M110 162c42-36 158-36 200 0M139 91c55 8 134 87 142 142M281 91c-8 55-87 134-142 142" stroke="#cba258" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  <text x="210" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#006241">Washer DD Motor</text>
+</svg>

@@ -1,0 +1,134 @@
+<svg width="1440" height="1080" viewBox="0 0 1440 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="260" y1="44" x2="1176" y2="1028" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F6F2"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="steelA" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#EFF2F4"/>
+      <stop offset="0.38" stop-color="#B4BEC6"/>
+      <stop offset="0.72" stop-color="#7C8D99"/>
+      <stop offset="1" stop-color="#DEE5EA"/>
+    </linearGradient>
+    <linearGradient id="steelB" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8FAFB"/>
+      <stop offset="0.42" stop-color="#C4CDD4"/>
+      <stop offset="0.78" stop-color="#8998A3"/>
+      <stop offset="1" stop-color="#EEF2F5"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FCFCFB"/>
+      <stop offset="1" stop-color="#F1F1EE"/>
+    </linearGradient>
+    <filter id="shadow" x="32" y="102" width="1376" height="888" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="28"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.11 0 0 0 0 0.13 0 0 0 0 0.16 0 0 0 0.14 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+    <filter id="soft" x="0" y="0" width="1440" height="1080" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="1080" fill="url(#bg)"/>
+  <g opacity="0.4" filter="url(#soft)">
+    <ellipse cx="1180" cy="216" rx="182" ry="150" fill="#C8DAD2"/>
+    <ellipse cx="334" cy="882" rx="260" ry="186" fill="#E6EEE9"/>
+  </g>
+
+  <g stroke="#C9D7D0" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <path d="M124 180H242"/>
+    <path d="M242 180V272"/>
+    <path d="M1180 186H1304"/>
+    <path d="M1180 186V286"/>
+    <path d="M198 860H324"/>
+    <path d="M324 860V940"/>
+    <path d="M1094 790H1298"/>
+    <path d="M1298 790V910"/>
+    <circle cx="242" cy="272" r="7" fill="#B78F48" stroke="none"/>
+    <circle cx="1180" cy="286" r="7" fill="#B78F48" stroke="none"/>
+    <circle cx="324" cy="940" r="7" fill="#B78F48" stroke="none"/>
+    <circle cx="1298" cy="910" r="7" fill="#B78F48" stroke="none"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="88" y="144" width="1264" height="800" rx="56" fill="white" fill-opacity="0.92"/>
+  </g>
+
+  <rect x="140" y="194" width="484" height="700" rx="42" fill="url(#card)"/>
+  <rect x="664" y="194" width="636" height="364" rx="42" fill="url(#card)"/>
+  <rect x="664" y="582" width="636" height="312" rx="42" fill="url(#card)"/>
+
+  <rect x="176" y="230" width="186" height="44" rx="22" fill="#1D3A32"/>
+  <text x="200" y="259" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="700">SAMSUNG HVAC</text>
+  <text x="176" y="340" fill="#1D1D1F" font-family="Arial, sans-serif" font-size="58" font-weight="700">Digital Inverter</text>
+  <text x="176" y="406" fill="#1D1D1F" font-family="Arial, sans-serif" font-size="58" font-weight="700">Scroll Compressor</text>
+  <text x="176" y="472" fill="#5D676E" font-family="Arial, sans-serif" font-size="28">
+    <tspan x="176" dy="0">Samsung compressor reference links를 바탕으로 한</tspan>
+    <tspan x="176" dy="38">고효율 unitary / heat pump stage 이미지.</tspan>
+  </text>
+
+  <rect x="176" y="548" width="156" height="42" rx="21" fill="#E5F1EB"/>
+  <text x="202" y="576" fill="#1D3A32" font-family="Arial, sans-serif" font-size="22" font-weight="700">R454B READY</text>
+  <rect x="344" y="548" width="118" height="42" rx="21" fill="#F2E7D5"/>
+  <text x="373" y="576" fill="#6E5530" font-family="Arial, sans-serif" font-size="22" font-weight="700">26 SEER</text>
+
+  <g transform="translate(142 592)">
+    <ellipse cx="224" cy="146" rx="154" ry="150" fill="#D8E1E6" opacity="0.48"/>
+    <rect x="90" y="40" width="268" height="318" rx="82" fill="url(#steelA)" stroke="#73818C" stroke-width="6"/>
+    <ellipse cx="224" cy="66" rx="134" ry="38" fill="#EEF3F6" stroke="#73818C" stroke-width="6"/>
+    <ellipse cx="224" cy="330" rx="134" ry="42" fill="#6C7C88" stroke="#73818C" stroke-width="6"/>
+    <rect x="174" y="-8" width="104" height="92" rx="28" fill="#8A98A3" stroke="#73818C" stroke-width="6"/>
+    <path d="M268 6C320 14 350 44 372 110" stroke="#008C5F" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="224" cy="158" rx="94" ry="90" fill="#E9EFF2" stroke="#73818C" stroke-width="6"/>
+    <path d="M188 136C230 112 280 124 302 168C274 210 214 220 176 190C168 170 174 150 188 136Z" fill="#7D8B95"/>
+    <path d="M176 156C214 120 278 130 292 176" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="8" stroke-linecap="round"/>
+    <path d="M162 358L124 396" stroke="#61717C" stroke-width="10" stroke-linecap="round"/>
+    <path d="M288 358L326 396" stroke="#61717C" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <rect x="704" y="228" width="180" height="42" rx="21" fill="#1D3A32"/>
+  <text x="732" y="256" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700">WASHER MOTOR</text>
+  <text x="704" y="328" fill="#1D1D1F" font-family="Arial, sans-serif" font-size="42" font-weight="700">Direct Drive Motor</text>
+  <text x="704" y="380" fill="#5D676E" font-family="Arial, sans-serif" font-size="26">
+    <tspan x="704" dy="0">세탁기 모터를 함께 배치해</tspan>
+    <tspan x="704" dy="34">가전 파워트레인 허브 이미지를 강화.</tspan>
+  </text>
+
+  <g transform="translate(974 232)">
+    <ellipse cx="176" cy="142" rx="144" ry="130" fill="#DBE4E8" opacity="0.52"/>
+    <circle cx="176" cy="142" r="122" fill="url(#steelB)" stroke="#74828D" stroke-width="7"/>
+    <circle cx="176" cy="142" r="86" fill="#EDF2F5" stroke="#74828D" stroke-width="6"/>
+    <circle cx="176" cy="142" r="28" fill="#C79B54"/>
+    <g stroke="#5D6B75" stroke-width="6" stroke-linecap="round">
+      <path d="M176 56V92"/>
+      <path d="M219 68L205 101"/>
+      <path d="M251 100L221 119"/>
+      <path d="M262 142H226"/>
+      <path d="M251 184L221 165"/>
+      <path d="M219 216L205 183"/>
+      <path d="M176 228V192"/>
+      <path d="M133 216L147 183"/>
+      <path d="M101 184L131 165"/>
+      <path d="M90 142H126"/>
+      <path d="M101 100L131 119"/>
+      <path d="M133 68L147 101"/>
+    </g>
+  </g>
+
+  <rect x="704" y="620" width="152" height="40" rx="20" fill="#0071E3"/>
+  <text x="735" y="646" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="700">SYSTEM VIEW</text>
+  <text x="704" y="722" fill="#1D1D1F" font-family="Arial, sans-serif" font-size="25" font-weight="700">Application</text>
+  <rect x="904" y="694" width="300" height="38" rx="19" fill="#E5F1EB"/>
+  <text x="930" y="719" fill="#1D3A32" font-family="Arial, sans-serif" font-size="23">Unitary / Heat Pump</text>
+  <text x="704" y="786" fill="#1D1D1F" font-family="Arial, sans-serif" font-size="25" font-weight="700">Efficiency</text>
+  <rect x="904" y="758" width="276" height="38" rx="19" fill="#E5F1EB"/>
+  <text x="930" y="783" fill="#1D3A32" font-family="Arial, sans-serif" font-size="23">High partial-load control</text>
+  <text x="704" y="850" fill="#1D1D1F" font-family="Arial, sans-serif" font-size="25" font-weight="700">Brand cue</text>
+  <rect x="904" y="822" width="308" height="38" rx="19" fill="#F2E7D5"/>
+  <text x="930" y="847" fill="#6E5530" font-family="Arial, sans-serif" font-size="23">Samsung industrial finish</text>
+</svg>

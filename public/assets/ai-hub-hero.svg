@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI Hub dashboard</title>
+  <desc id="desc">A warm dashboard composition for compressor and motor AI app cards.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000" flood-opacity=".24"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="920" height="720" rx="12" fill="#f2f0eb"/>
+  <rect x="72" y="66" width="776" height="588" rx="12" fill="#fff" filter="url(#shadow)"/>
+  <rect x="72" y="66" width="776" height="98" rx="12" fill="#1E3932"/>
+  <circle cx="124" cy="115" r="28" fill="#00754A"/>
+  <text x="124" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff">AI</text>
+  <text x="174" y="107" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">Samsung compressor AI Hub</text>
+  <text x="174" y="134" font-family="Arial, sans-serif" font-size="15" fill="rgba(255,255,255,.7)">C&amp;M Biz. Team workspace</text>
+  <rect x="116" y="210" width="210" height="170" rx="12" fill="#f2f0eb"/>
+  <rect x="356" y="210" width="210" height="170" rx="12" fill="#f2f0eb"/>
+  <rect x="596" y="210" width="210" height="170" rx="12" fill="#f2f0eb"/>
+  <g transform="translate(162 238)">
+    <rect x="20" y="24" width="72" height="92" rx="18" fill="#2b5148"/>
+    <ellipse cx="56" cy="24" rx="36" ry="12" fill="#006241"/>
+    <path d="M41 45h30v52H41z" fill="#cba258" opacity=".8"/>
+    <circle cx="56" cy="71" r="20" fill="#fff" opacity=".22"/>
+  </g>
+  <g transform="translate(398 236)">
+    <ellipse cx="64" cy="76" rx="52" ry="58" fill="#00754A"/>
+    <circle cx="64" cy="76" r="34" fill="#f2f0eb"/>
+    <path d="M64 42c28 20 29 48 0 68-29-20-28-48 0-68z" fill="#1E3932"/>
+  </g>
+  <g transform="translate(640 236)">
+    <circle cx="62" cy="74" r="58" fill="#2b5148"/>
+    <path d="M42 93c-20-34 14-70 48-47 30 20 4 64-28 47-16-9-7-31 9-25" fill="none" stroke="#cba258" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <text x="146" y="416" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#006241">Recipro</text>
+  <text x="386" y="416" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#006241">Rotary</text>
+  <text x="626" y="416" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#006241">Scroll</text>
+  <rect x="116" y="462" width="440" height="126" rx="12" fill="#1E3932"/>
+  <text x="146" y="505" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">AI app queue</text>
+  <rect x="146" y="528" width="118" height="28" rx="14" fill="#00754A"/>
+  <rect x="280" y="528" width="118" height="28" rx="14" fill="#fff"/>
+  <rect x="414" y="528" width="92" height="28" rx="14" fill="#cba258"/>
+  <text x="160" y="548" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff">Spec Search</text>
+  <text x="302" y="548" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#00754A">RFQ Brief</text>
+  <text x="436" y="548" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3932">Quality</text>
+  <rect x="590" y="462" width="216" height="126" rx="12" fill="#faf6ee"/>
+  <circle cx="648" cy="526" r="32" fill="#00754A"/>
+  <circle cx="716" cy="526" r="32" fill="#1E3932"/>
+  <path d="M634 526h28M648 512v28M702 526h28" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <text x="622" y="580" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#33433d">Motor extension</text>
+</svg>
